@@ -294,7 +294,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({1{1'b0}}),
           .i_mask             ({1{1'b1}}),
           .o_value            (o_register_0_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -323,7 +323,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({1{1'b0}}),
           .i_mask             ({1{1'b1}}),
           .o_value            (o_register_0_bit_field_1),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -352,7 +352,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({2{1'b0}}),
           .i_mask             ({2{1'b1}}),
           .o_value            (o_register_0_bit_field_2),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -381,7 +381,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({2{1'b0}}),
           .i_mask             ({2{1'b1}}),
           .o_value            (o_register_0_bit_field_3),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -410,7 +410,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_0_bit_field_4[4*(i)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -439,7 +439,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_0_bit_field_5[4*(i)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -468,7 +468,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_1_bit_field_4[4*(2*i+j)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -497,7 +497,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_1_bit_field_5[4*(2*i+j)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -526,7 +526,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_2_bit_field_4[4*(4*i+2*j+k)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -555,7 +555,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_2_bit_field_5[4*(4*i+2*j+k)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -584,7 +584,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({1{1'b0}}),
           .i_mask             ({1{1'b1}}),
           .o_value            (o_register_3_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -613,7 +613,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_file_4_register_file_0_register_0_bit_field_4[4*(16*i+8*j+4*k+2*l+m)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -642,7 +642,7 @@ RSpec.describe 'bit_field/type/rwl' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_file_4_register_file_0_register_0_bit_field_5[4*(16*i+8*j+4*k+2*l+m)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
     end

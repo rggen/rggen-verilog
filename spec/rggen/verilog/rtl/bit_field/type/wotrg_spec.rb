@@ -248,7 +248,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({1{1'b0}}),
           .i_mask             ({1{1'b1}}),
           .o_value            (o_register_0_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -278,7 +278,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({16{1'b0}}),
           .i_mask             ({16{1'b1}}),
           .o_value            (o_register_0_bit_field_1),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -308,7 +308,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({64{1'b0}}),
           .i_mask             ({64{1'b1}}),
           .o_value            (o_register_1_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -338,7 +338,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_2_bit_field_0[4*(i)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -368,7 +368,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_3_bit_field_0[4*(4*i+j)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -398,7 +398,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_4_bit_field_0[4*(8*i+4*j+k)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
 
@@ -428,7 +428,7 @@ RSpec.describe 'bit_field/type/wotrg' do
           .i_value            ({4{1'b0}}),
           .i_mask             ({4{1'b1}}),
           .o_value            (o_register_file_5_register_file_0_register_0_bit_field_0[4*(32*i+16*j+8*k+4*l+m)+:4]),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       CODE
     end
