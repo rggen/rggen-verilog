@@ -290,7 +290,7 @@ RSpec.describe 'register/verilog_top' do
               .i_value            ({2{1'b0}}),
               .i_mask             ({2{1'b1}}),
               .o_value            (o_register_0_bit_field_0),
-              .o_value_unmasked   ()
+              .o_value_masked     ()
             );
           end
           if (1) begin : g_bit_field_1
@@ -318,7 +318,7 @@ RSpec.describe 'register/verilog_top' do
               .i_value            ({2{1'b0}}),
               .i_mask             ({2{1'b1}}),
               .o_value            (o_register_0_bit_field_1),
-              .o_value_unmasked   ()
+              .o_value_masked     ()
             );
           end
         end endgenerate
@@ -420,7 +420,7 @@ RSpec.describe 'register/verilog_top' do
                 .i_value            ({2{1'b0}}),
                 .i_mask             ({2{1'b1}}),
                 .o_value            (o_register_2_bit_field_0[2*(i)+:2]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
             if (1) begin : g_bit_field_1
@@ -448,7 +448,7 @@ RSpec.describe 'register/verilog_top' do
                 .i_value            ({2{1'b0}}),
                 .i_mask             ({2{1'b1}}),
                 .o_value            (o_register_2_bit_field_1[2*(i)+:2]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end
@@ -518,7 +518,7 @@ RSpec.describe 'register/verilog_top' do
                 .i_value            ({2{1'b0}}),
                 .i_mask             ({2{1'b1}}),
                 .o_value            (o_register_3_bit_field_0[2*(i)+:2]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
             if (1) begin : g_bit_field_1
@@ -546,7 +546,7 @@ RSpec.describe 'register/verilog_top' do
                 .i_value            ({2{1'b0}}),
                 .i_mask             ({2{1'b1}}),
                 .o_value            (o_register_3_bit_field_1[2*(i)+:2]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end
@@ -623,7 +623,7 @@ RSpec.describe 'register/verilog_top' do
                   .i_value            ({2{1'b0}}),
                   .i_mask             ({2{1'b1}}),
                   .o_value            (o_register_4_bit_field_0[2*(2*i+j)+:2]),
-                  .o_value_unmasked   ()
+                  .o_value_masked     ()
                 );
               end
               if (1) begin : g_bit_field_1
@@ -651,7 +651,7 @@ RSpec.describe 'register/verilog_top' do
                   .i_value            ({2{1'b0}}),
                   .i_mask             ({2{1'b1}}),
                   .o_value            (o_register_4_bit_field_1[2*(2*i+j)+:2]),
-                  .o_value_unmasked   ()
+                  .o_value_masked     ()
                 );
               end
             end
@@ -720,7 +720,7 @@ RSpec.describe 'register/verilog_top' do
               .i_value            ({2{1'b0}}),
               .i_mask             ({2{1'b1}}),
               .o_value            (o_register_5),
-              .o_value_unmasked   ()
+              .o_value_masked     ()
             );
           end
         end endgenerate
@@ -791,7 +791,7 @@ RSpec.describe 'register/verilog_top' do
                   .i_value            ({2{1'b0}}),
                   .i_mask             ({2{1'b1}}),
                   .o_value            (o_register_file_6_register_file_0_register_0_bit_field_0[2*(8*i+4*j+2*k+l)+:2]),
-                  .o_value_unmasked   ()
+                  .o_value_masked     ()
                 );
               end
             end
@@ -862,7 +862,7 @@ RSpec.describe 'register/verilog_top' do
                 .i_value            ({2{1'b0}}),
                 .i_mask             ({2{1'b1}}),
                 .o_value            (o_register_file_7_register_file_0_register_0_bit_field_0[2*(2*i+j)+:2]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end

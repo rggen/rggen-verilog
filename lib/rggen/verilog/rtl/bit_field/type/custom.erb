@@ -27,5 +27,5 @@ rggen_bit_field #(
   .i_value            (<%= input_port(:value_in) %>),
   .i_mask             (<%= fill_1(width) %>),
   .o_value            (<%= output_port(:value_out) %>),
-  .o_value_unmasked   ()
+  .o_value_masked     ()
 );

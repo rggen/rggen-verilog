@@ -166,7 +166,7 @@ RSpec.describe 'register_file/verilog_top' do
                 .i_value            ({1{1'b0}}),
                 .i_mask             ({1{1'b1}}),
                 .o_value            (o_register_file_0_register_0_bit_field_0),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end
@@ -230,7 +230,7 @@ RSpec.describe 'register_file/verilog_top' do
                 .i_value            ({1{1'b0}}),
                 .i_mask             ({1{1'b1}}),
                 .o_value            (o_register_file_0_register_1_bit_field_0),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end
@@ -300,7 +300,7 @@ RSpec.describe 'register_file/verilog_top' do
                   .i_value            ({1{1'b0}}),
                   .i_mask             ({1{1'b1}}),
                   .o_value            (o_register_file_1_register_file_0_register_0_bit_field_0),
-                  .o_value_unmasked   ()
+                  .o_value_masked     ()
                 );
               end
             end
@@ -365,7 +365,7 @@ RSpec.describe 'register_file/verilog_top' do
                 .i_value            ({1{1'b0}}),
                 .i_mask             ({1{1'b1}}),
                 .o_value            (o_register_file_1_register_1_bit_field_0),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end
@@ -443,7 +443,7 @@ RSpec.describe 'register_file/verilog_top' do
                           .i_value            ({1{1'b0}}),
                           .i_mask             ({1{1'b1}}),
                           .o_value            (o_register_file_2_register_file_0_register_0_bit_field_0[1*(8*i+4*j+2*k+l)+:1]),
-                          .o_value_unmasked   ()
+                          .o_value_masked     ()
                         );
                       end
                     end
@@ -514,7 +514,7 @@ RSpec.describe 'register_file/verilog_top' do
                         .i_value            ({1{1'b0}}),
                         .i_mask             ({1{1'b1}}),
                         .o_value            (o_register_file_2_register_1_bit_field_0[1*(8*i+4*j+2*k+l)+:1]),
-                        .o_value_unmasked   ()
+                        .o_value_masked     ()
                       );
                     end
                   end
@@ -594,7 +594,7 @@ RSpec.describe 'register_file/verilog_top' do
                         .i_value            ({1{1'b0}}),
                         .i_mask             ({1{1'b1}}),
                         .o_value            (o_register_file_3_register_file_0_register_0_bit_field_0[1*(4*i+2*j+k)+:1]),
-                        .o_value_unmasked   ()
+                        .o_value_masked     ()
                       );
                     end
                   end
@@ -665,7 +665,7 @@ RSpec.describe 'register_file/verilog_top' do
                       .i_value            ({1{1'b0}}),
                       .i_mask             ({1{1'b1}}),
                       .o_value            (o_register_file_3_register_1_bit_field_0[1*(4*i+2*j+k)+:1]),
-                      .o_value_unmasked   ()
+                      .o_value_masked     ()
                     );
                   end
                 end
