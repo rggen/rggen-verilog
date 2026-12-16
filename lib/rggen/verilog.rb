@@ -36,6 +36,7 @@ RgGen.setup_plugin :'rggen-verilog' do |plugin|
     'verilog/rtl/register/type/indirect',
     'verilog/rtl/register/type/maskable',
     'verilog/rtl/register/type/rw',
+    'verilog/rtl/register/interrupt',
     'verilog/rtl/bit_field/verilog_top',
     'verilog/rtl/bit_field/type',
     'verilog/rtl/bit_field/type/counter',
